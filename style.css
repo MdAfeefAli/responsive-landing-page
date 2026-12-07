@@ -1,0 +1,282 @@
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #635bdb;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #635bdb;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 550px;
+    padding: 100px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #e9e7ff, #f7f5ff);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #635bdb;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #25234a;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.cta-button {
+    display: inline-block;
+    background-color: #635bdb;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #4941b8;
+    transform: translateY(-3px);
+}
+
+/* Services Section */
+.services {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: #25234a;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 35px 25px;
+    background: #f8f7ff;
+    border-radius: 12px;
+    border: 1px solid #e9e7ff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    color: #635bdb;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+}
+
+/* About Section */
+.about {
+    padding: 70px 5%;
+    text-align: center;
+    background: #f8f7ff;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #666;
+}
+
+/* Contact Section */
+.contact {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    padding: 22px;
+    text-align: center;
+    background: #25234a;
+    color: white;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 70px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services h2,
+    .about h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+}
+
+/* Extra polish */
+section {
+    scroll-margin-top: 75px;
+}
+
+.service-card {
+    min-height: 160px;
+}
+
+.cta-button:focus-visible,
+.nav-links a:focus-visible,
+.menu-btn:focus-visible {
+    outline: 3px solid #25234a;
+    outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .services,
+    .contact {
+        padding: 55px 5%;
+    }
+}
